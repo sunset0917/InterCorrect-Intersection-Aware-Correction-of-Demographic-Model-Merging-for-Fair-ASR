@@ -9,7 +9,6 @@ BASE_MODEL_PATH = ""
 OUTPUT_DIR = ""
 CHECKPOINT_PATHS = []
 def load_state_dict(path: Path) -> Dict[str, torch.Tensor]:
-    logger.info(f"Loading checkpoint: {path}")
     raw = torch.load(path, map_location="cpu")
     if isinstance(raw, dict):
         for key in ("model", "model_state_dict", "state_dict"):
