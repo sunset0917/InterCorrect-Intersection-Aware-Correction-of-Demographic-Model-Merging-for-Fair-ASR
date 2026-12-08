@@ -62,7 +62,7 @@ def parse_args():
     parser.add_argument("--output_dir", type=str, default="/home/ashley-bravo/EXPERIMENTATION/RANDOM_CONTROL/4th-Control/Breadcrumbs/Hispanic-Male")
     parser.add_argument("--beta", type=float, default=0.90)
     parser.add_argument("--gamma", type=float, default=0.99)
-    parser.add_argument("--alpha", type=float, default=1/17)
+    parser.add_argument("--alpha", type=float, default=1/18)
     return parser.parse_args()
 
 def main():
