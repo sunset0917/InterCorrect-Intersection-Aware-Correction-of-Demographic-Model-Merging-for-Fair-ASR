@@ -24,9 +24,9 @@ Contains the implementation scripts used to compute intersections and perform th
 
 Includes the scripts used to perform model merging across various techniques:
 
-* **Linear Merging** (5 variants)
+* **Linear Merging**
 * **TIES-Merging**
-* **Task Arithmetic (Addition)**
+* **Task Arithmetic**
 * **Model Breadcrumbs**
 * **DARE + TIES Hybrid**
 
